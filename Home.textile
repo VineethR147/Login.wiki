@@ -1,4 +1,4 @@
 Welcome to the Login wiki!
 Developed By-Vineeth Rajesh, 2nd year EEE 
 Roll Number- 181EE254
-This is a note making app that uses firebase authentication for users to sign in and also makes use of the firebase realtime database for the storage of user's notes.
+This is a note making app that uses firebase authentication for users to sign in ,it also uses the firebase realtime database for storing user notes.
